@@ -1,0 +1,228 @@
+{
+  "version": 4,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 28
+  },
+  "configurePresets": [
+    {
+      "name": "impaws-x64-linux",
+      "displayName": "impaws Linux x64 (Clang)",
+      "inherits": "x64-linux",
+      "binaryDir": "${sourceDir}/out/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/libauxid/cmake/toolchains/x64-linux-clang.cmake"
+      }
+    },
+    {
+      "name": "impaws-arm64-linux",
+      "displayName": "impaws Linux ARM64 (Clang Cross)",
+      "inherits": "arm64-linux",
+      "binaryDir": "${sourceDir}/out/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/libauxid/cmake/toolchains/arm64-linux-clang.cmake"
+      }
+    },
+    {
+      "name": "impaws-x64-linux-gcc",
+      "displayName": "impaws Linux x64 (GCC 15.2)",
+      "inherits": "x64-linux-gcc",
+      "binaryDir": "${sourceDir}/out/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/libauxid/cmake/toolchains/x64-linux-gcc.cmake"
+      }
+    },
+    {
+      "name": "impaws-arm64-linux-gcc",
+      "displayName": "impaws Linux ARM64 (GCC 15.2 Cross)",
+      "inherits": "arm64-linux-gcc",
+      "binaryDir": "${sourceDir}/out/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/libauxid/cmake/toolchains/arm64-linux-gcc.cmake"
+      }
+    },
+    {
+      "name": "impaws-x64-windows-mingw-gcc",
+      "displayName": "impaws Windows x64 (MinGW GCC 15.2)",
+      "inherits": "x64-windows-mingw-gcc",
+      "binaryDir": "${sourceDir}/out/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/libauxid/cmake/toolchains/x64-windows-mingw-gcc.cmake"
+      }
+    },
+    {
+      "name": "impaws-x64-windows-msvc",
+      "displayName": "impaws Windows x64 (Ninja MSVC)",
+      "inherits": "x64-windows-msvc",
+      "binaryDir": "${sourceDir}/out/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/libauxid/cmake/toolchains/x64-windows-msvc.cmake"
+      }
+    },
+    {
+      "name": "impaws-x64-windows-clang",
+      "displayName": "impaws Windows x64 (Ninja Clang)",
+      "inherits": "x64-windows-clang",
+      "binaryDir": "${sourceDir}/out/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/libauxid/cmake/toolchains/x64-windows-clang.cmake"
+      }
+    },
+    {
+      "name": "impaws-arm64-windows-clang",
+      "displayName": "impaws Windows ARM64 (Ninja Clang Cross)",
+      "inherits": "arm64-windows-clang",
+      "binaryDir": "${sourceDir}/out/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/libauxid/cmake/toolchains/arm64-windows-clang.cmake"
+      }
+    },
+    {
+      "name": "impaws-arm64-windows-msvc",
+      "displayName": "impaws Windows ARM64 (Ninja MSVC)",
+      "inherits": "arm64-windows-msvc",
+      "binaryDir": "${sourceDir}/out/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/libauxid/cmake/toolchains/arm64-windows-msvc.cmake"
+      }
+    },
+    {
+      "name": "impaws-x64-windows",
+      "displayName": "impaws Windows x64 (Visual Studio 2026)",
+      "inherits": "x64-windows",
+      "binaryDir": "${sourceDir}/out/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/libauxid/cmake/toolchains/x64-windows-msvc.cmake"
+      }
+    },
+    {
+      "name": "impaws-arm64-windows",
+      "displayName": "impaws Windows ARM64 (Visual Studio 2026)",
+      "inherits": "arm64-windows",
+      "binaryDir": "${sourceDir}/out/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/libauxid/cmake/toolchains/arm64-windows-msvc.cmake"
+      }
+    },
+    {
+      "name": "impaws-wasm32-emscripten",
+      "displayName": "impaws WebAssembly (Emscripten)",
+      "inherits": "wasm32-emscripten",
+      "binaryDir": "${sourceDir}/out/build/${presetName}",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/libauxid/cmake/toolchains/wasm32-emscripten-clang.cmake"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "impaws-x64-linux",
+      "configurePreset": "impaws-x64-linux"
+    },
+    {
+      "name": "impaws-arm64-linux",
+      "configurePreset": "impaws-arm64-linux"
+    },
+    {
+      "name": "impaws-x64-linux-gcc",
+      "configurePreset": "impaws-x64-linux-gcc"
+    },
+    {
+      "name": "impaws-arm64-linux-gcc",
+      "configurePreset": "impaws-arm64-linux-gcc"
+    },
+    {
+      "name": "impaws-x64-windows-mingw-gcc",
+      "configurePreset": "impaws-x64-windows-mingw-gcc"
+    },
+    {
+      "name": "impaws-x64-windows-msvc",
+      "configurePreset": "impaws-x64-windows-msvc"
+    },
+    {
+      "name": "impaws-x64-windows-clang",
+      "configurePreset": "impaws-x64-windows-clang"
+    },
+    {
+      "name": "impaws-arm64-windows-clang",
+      "configurePreset": "impaws-arm64-windows-clang"
+    },
+    {
+      "name": "impaws-arm64-windows-msvc",
+      "configurePreset": "impaws-arm64-windows-msvc"
+    },
+    {
+      "name": "impaws-x64-windows",
+      "configurePreset": "impaws-x64-windows"
+    },
+    {
+      "name": "impaws-arm64-windows",
+      "configurePreset": "impaws-arm64-windows"
+    },
+    {
+      "name": "impaws-wasm32-emscripten",
+      "configurePreset": "impaws-wasm32-emscripten"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "impaws-x64-linux",
+      "configurePreset": "impaws-x64-linux",
+      "configuration": "Release",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "impaws-x64-linux-gcc",
+      "configurePreset": "impaws-x64-linux-gcc",
+      "configuration": "Release",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "impaws-x64-windows-mingw-gcc",
+      "configurePreset": "impaws-x64-windows-mingw-gcc",
+      "configuration": "Release",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "impaws-x64-windows",
+      "configurePreset": "impaws-x64-windows",
+      "configuration": "Release",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "impaws-x64-windows-msvc",
+      "configurePreset": "impaws-x64-windows-msvc",
+      "configuration": "Release",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "impaws-x64-windows-clang",
+      "configurePreset": "impaws-x64-windows-clang",
+      "configuration": "Release",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "impaws-wasm32-emscripten",
+      "configurePreset": "impaws-wasm32-emscripten",
+      "configuration": "Release",
+      "output": {
+        "outputOnFailure": true
+      }
+    }
+  ],
+  "include": [
+    "libauxid/CMakePresets.json"
+  ]
+}
