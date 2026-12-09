@@ -12,6 +12,7 @@ module;
 #include <auxid/macros.hpp>
 
 #include <cstdio>
+#include <new>
 
 module impaws;
 
