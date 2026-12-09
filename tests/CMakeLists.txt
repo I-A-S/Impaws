@@ -24,8 +24,12 @@ set_target_properties(CApiSmoke PROPERTIES
     C_EXTENSIONS OFF
     LINKER_LANGUAGE CXX
 )
-if(CMAKE_C_COMPILER_ID MATCHES "^(Clang|GNU)$")
+if(CMAKE_C_COMPILER_ID STREQUAL "Clang")
     target_compile_options(CApiSmoke PRIVATE -Wall -Wextra -pedantic -Werror)
+elseif(CMAKE_C_COMPILER_ID STREQUAL "GNU")
+    # libauxid passes -fno-rtti to every language, and GCC warns about it in C with no flag to
+    # silence it, so -Werror is left out here.
+    target_compile_options(CApiSmoke PRIVATE -Wall -Wextra -pedantic)
 endif()
 if(CMAKE_CXX_COMPILER_ID STREQUAL "GNU")
     target_link_options(CApiSmoke PRIVATE "LINKER:--allow-multiple-definition")
