@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="logo.png" alt="Impaws Logo" width="190" style="border-radius: 1.15rem;"/>
+  <img src="logo.png" alt="Impaws Logo" width="170" style="border-radius: 1.15rem;"/>
   <br/>
 
   <img src="https://img.shields.io/badge/license-Apache_2.0-darkblue.svg" alt="License"/>
