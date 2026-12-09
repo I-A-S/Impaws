@@ -21,4 +21,8 @@ FetchContent_Declare(
   OVERRIDE_FIND_PACKAGE
 )
 
+set(EARCUT_BUILD_TESTS OFF CACHE BOOL "" FORCE)
+set(EARCUT_BUILD_BENCH OFF CACHE BOOL "" FORCE)
+set(EARCUT_BUILD_VIZ OFF CACHE BOOL "" FORCE)
+
 FetchContent_MakeAvailable(glm meshoptimizer earcut)
