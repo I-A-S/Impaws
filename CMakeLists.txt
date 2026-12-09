@@ -27,6 +27,8 @@ option(impaws_BUILD_TESTS "Build unit tests" ${impaws_IS_TOP_LEVEL})
 
 include(cmake/find_deps.cmake)
 
+add_subdirectory(vendor)
+
 add_subdirectory(src)
 
 if(impaws_BUILD_TESTS)
